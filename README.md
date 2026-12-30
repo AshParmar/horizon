@@ -1,4 +1,4 @@
-# 🚀 AI Recruiter Copilot
+﻿# 🚀 AI Recruiter Copilot
 
 > **Intelligent Recruitment Automation with LangGraph & Composio**  
 > Transform your hiring process with an AI-powered pipeline that automatically processes resumes, enriches profiles, scores candidates, schedules interviews, and maintains organized records.
@@ -99,7 +99,7 @@ Traditional recruitment is painfully slow and manual:
 
 Below is a high-level diagram of the complete AI Recruiter pipeline, from monitoring emails to scheduling interviews and exporting data.
 
-![AI Recruiter Workflow Diagram](docs/images/workflow.png)
+![AI Recruiter Workflow Diagram](docs/images/image.png)
 
 > You can also generate a real-time image of the graph by running:
 > `python scripts/visualize_pipeline.py`
@@ -269,8 +269,8 @@ Here's how the components work together in the pipeline:
 
 ```bash
 # Clone the repository
-git clone https://github.com/AshParmar/horizon-latex.git
-cd horizon-latex
+git clone https://github.com/AshParmar/horizon.git
+cd horizon
 
 # Create and activate virtual environment
 python -m venv comp
@@ -350,8 +350,8 @@ OUTPUT FILES:
 #### 1. Clone & Setup Virtual Environment
 
 ```bash
-git clone https://github.com/AshParmar/horizon-latex.git
-cd horizon-latex
+git clone https://github.com/AshParmar/horizon.git
+cd horizon
 python -m venv comp
 source comp/bin/activate  # On Windows: .\comp\Scripts\Activate.ps1
 ```
@@ -1057,9 +1057,9 @@ The generated graph shows:
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/AshParmar/horizon-latex/issues)
+- **Issues**: [GitHub Issues](https://github.com/AshParmar/horizon/issues)
 - **Documentation**: `docs/` folder
-- **Email**: ashparmar08@gmail.com
+- **Email**: ashiishparmar.devs@gmail.com
 
 ---
 
@@ -1067,6 +1067,7 @@ The generated graph shows:
 
 **Built with ❤️ for the Composio Hackathon**
 
-[⭐ Star this repo](https://github.com/AshParmar/horizon-latex) | [📖 Documentation](docs/) | [🐛 Report Bug](https://github.com/AshParmar/horizon-latex/issues)
+[⭐ Star this repo](https://github.com/AshParmar/horizon) | [📖 Documentation](docs/) | [🐛 Report Bug](https://github.com/AshParmar/horizon/issues)
 
 </div>
+
